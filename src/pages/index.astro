@@ -1,9 +1,11 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { Image } from 'astro:assets';
+import HeroAstroComponent from '../components/Hero.astro';
+import FooterAstroComponent from '../components/Footer.astro';
 
-import exampleimg from '../assets/images/favicon.svg'
+import SocialsAstroComponent from '../components/Socials.astro';
 import '../styles/global.css';  
+import Form from '../components/form.astro';
 ---
 
 <BaseLayout 
@@ -12,14 +14,13 @@ import '../styles/global.css';
   image="/images/home-og.jpg"
 >
   <main>
-    <h1 class="text-center" >Welcome to my new site!</h1>
-	<Image 
-        src={exampleimg} 
-        alt="Gallery submission"
-		priority
-		fit="'contain' | 'cover' | 'fill' | 'none' | 'scale-down'"
-		position='center or other css options'
-      />
+    <h1 class="text-center bg-amber-800" >Welcome to my new site!</h1>
+    <FooterAstroComponent></FooterAstroComponent>
+    
+    
+  <div class="flex items-center content-center text-center">
+    <SocialsAstroComponent/>
+  </div>
   </main>
 </BaseLayout>
 
