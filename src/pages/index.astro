@@ -2,10 +2,16 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import HeroAstroComponent from '../components/Hero.astro';
 import FooterAstroComponent from '../components/Footer.astro';
-
+import HeroFullWidthImageAstroComponent from '../components/VividReal-Theme/VividReal-Hero.astro';
+import VividRealValuePropComponent from '../components/VividReal-Theme/VividReal-ValueProp.astro'; 
+import VividRealCompanyMissionAstroComponent from '../components/VividReal-Theme/VividReal-CompanyMission.astro';
+import VividRealAboutUsComponent from '../components/VividReal-Theme/VividReal-AboutUs.astro';
 import SocialsAstroComponent from '../components/Socials.astro';
+import VividRealSocialProof from '../components/VividReal-Theme/VividReal-SocialProof.astro';
+import VividRealFinalCTA from '../components/VividReal-Theme/VividReal-FinalCTA.astro';
 import '../styles/global.css';  
 import Form from '../components/form.astro';
+import VividRealValueProp from '../components/VividReal-Theme/VividReal-ValueProp.astro';
 ---
 
 <BaseLayout 
@@ -14,13 +20,13 @@ import Form from '../components/form.astro';
   image="/images/home-og.jpg"
 >
   <main>
-    <h1 class="text-center bg-amber-800" >Welcome to my new site!</h1>
-    <FooterAstroComponent></FooterAstroComponent>
-    
-    
-  <div class="flex items-center content-center text-center">
-    <SocialsAstroComponent/>
-  </div>
+   <HeroFullWidthImageAstroComponent></HeroFullWidthImageAstroComponent>
+   <VividRealValuePropComponent></VividRealValuePropComponent> 
+   <VividRealCompanyMissionAstroComponent></VividRealCompanyMissionAstroComponent>
+   <VividRealSocialProof></VividRealSocialProof>
+   <VividRealAboutUsComponent></VividRealAboutUsComponent>
+   <VividRealFinalCTA></VividRealFinalCTA>
+   
   </main>
 </BaseLayout>
 
