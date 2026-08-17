@@ -4,6 +4,7 @@ import tailwindcss from "@tailwindcss/vite";
 //npm install tailwindcss @tailwindcss/vite
 
 export default defineConfig({
+  output: 'static',
   trailingSlash: 'always',
 
   build: {
