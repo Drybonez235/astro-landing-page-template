@@ -9,13 +9,18 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "deploy": "astro build && wrangler deploy"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.3",
-    "@tailwindcss/vite": "^4.3.3",
-    "astro": "^6.4.2",
-    "astro-icon": "^1.1.5",
-    "tailwindcss": "^4.3.3"
+    "@astrojs/cloudflare": "latest",
+    "@astrojs/sitemap": "latest",
+    "@tailwindcss/vite": "latest",
+    "astro": "latest",
+    "astro-icon": "latest",
+    "tailwindcss": "latest"
+  },
+  "devDependencies": {
+    "wrangler": "latest"
   }
 }
